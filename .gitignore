@@ -1,0 +1,87 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ---------------------------
+# Virtual Environments
+# ---------------------------
+venv/
+env/
+.rasa_env/
+rasa_env/
+.rasa/
+.rasa_cache/
+.rasa.lock
+
+# ---------------------------
+# Rasa Artifacts and Models
+# ---------------------------
+models/
+results/
+logs/
+*.log
+*.db
+*.sqlite
+*.json
+*.yml.backup
+
+# ---------------------------
+# Docker
+# ---------------------------
+*.pid
+*.tar
+*.bak
+*.tmp
+*.swp
+.docker/
+docker-compose.override.yml
+.dockerignore
+
+# ---------------------------
+# OS / IDE
+# ---------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# ---------------------------
+# Environment Files
+# ---------------------------
+.env
+.env.local
+.env.production
+.env.development
+
+# ---------------------------
+# Cache / Misc
+# ---------------------------
+.cache/
+*.lock
+*.pid
+*.gz
+*.zip
+*.rar
+*.h5
+*.pkl
+*.ckpt
+
+# ---------------------------
+# Node / Frontend (if used in UI)
+# ---------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json

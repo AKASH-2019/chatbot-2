@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  rasa:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5005:5005"
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+    environment:
+      - RASA_TELEMETRY_ENABLED=false
+    command: run --enable-api --cors "*" --port 5005
+    networks:
+      - rasa-network
+
+  # Optional: Action Server (if you have custom actions)
+  rasa-actions:
+    image: rasa/rasa-sdk:3.6.0
+    ports:
+      - "5055:5055"
+    volumes:
+      - ./actions:/app/actions
+    networks:
+      - rasa-network
+
+networks:
+  rasa-network:
+    driver: bridge
